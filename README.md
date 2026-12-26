@@ -1,5 +1,5 @@
 # AI StudyMate 📚
-
+![AI StudyMate Homepage](assets/home.webp)
 AI StudyMate is an intelligent PDF-based study assistant designed to help students understand, summarize, and review educational materials using artificial intelligence.
 
 ## ✨ Features
