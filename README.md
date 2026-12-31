@@ -58,3 +58,18 @@ The application currently runs locally using Ollama. No paid AI API is required 
 ## 👨‍💻 Developer
 
 GitHub: [sulzzr](https://github.com/sulzzr)
+
+## Screenshots
+
+### Homepage
+![AI StudyMate Homepage](assets/home.webp)
+
+### AI Assistant
+![AI Assistant](assets/assistant.png)
+
+### Smart Summary
+![Smart Summary](assets/summary.png)
+
+### Smart Quiz
+![Smart Quiz](assets/quiz1.png)
+![Smart Quiz](assets/quiz2.png)
